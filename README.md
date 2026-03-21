@@ -9,6 +9,13 @@
 ----------------------------------
 </div>
 
+
+**The project was also received with:**
+
+- 🥇 1st at the 2025 Nationals PLCNext Innovation Contest 
+- 🥇 1st at the 2026 Pennsylvania Invention Convention
+- 📜 The 2025 Hack Club X Congressional App Challenge Certification
+
 <details>
 <summary><kbd>Table of contents</kbd></summary>
 
