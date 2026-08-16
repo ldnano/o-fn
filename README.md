@@ -21,30 +21,30 @@
 
 #### TOC
 
-- [✨ Features](#-features)
-- [🚀 Usage](#-urage)
+- [Features](#-features)
+- [Usage](#-urage)
   - [How to Operate](#how-to-operate)
   - [Game Mode Overview](#game-mode-overview)
   - [How to Play](#how-to-play)
-- [📊 Flowcharts](#-flowcharts)
+- [Flowcharts](#-flowcharts)
   - [Logic](#logic-)
   - [GUI](#gui-)
   - [Debugging](#debugging-)
-- [🍱 Piece/Cavity Descriptions](#-piece-cavity-descriptions)
+- [Piece/Cavity Descriptions](#-piece-cavity-descriptions)
   - [List of pieces](#list-of-pieces)
   - [Cavity Anatomy](#cavity-anatomy)
-- [💾 Programming Documentation](#-programming-documentation)
+- [Programming Documentation](#-programming-documentation)
   - [Tasks](#tasks)
   - [Function Blocks](#function-blocks)
   - [Variables](#variables)
-- [🔌 Electrical Wiring Diagram](#-electrical-wiring-diagram)
+- [Electrical Wiring Diagram](#-electrical-wiring-diagram)
 - [🗺 Monorepo Layout](#-monorepo-layout)
 
 ####
 
 </details>
 
-## ✨ Features
+## Features
 
 * Automatic piece-removal detection
 * Circuit-based tong penalty loop
@@ -56,7 +56,7 @@
 * Two (repurposed car) speakers & immersive audio
 * Plug-and-outlet power for project & tongs
 
-## 🚀 Usage
+## Usage
 
 ### How to Operate
 
@@ -87,7 +87,7 @@ As a singleplayer game, players of blitz mode aim to remove every piece in the l
 4, The leaderboard on the right will update with money counts accordingly and the "end game" button allows the game to be exited early.
 5. When the game ends and the deck has been emptied, the final leaderboard and a thank you message will appear.
 
-## 📊 Flowcharts
+## Flowcharts
 
 ### <details><summary>Logic</summary> ![ResetBetweenGames Example](docs/flowcharts/LOGIC.png)</details>
 
@@ -95,7 +95,7 @@ As a singleplayer game, players of blitz mode aim to remove every piece in the l
 
 ### <details><summary>Debugging</summary> ![ResetBetweenGames Example](docs/flowcharts/DEBUGGING.png)</details>
 
-## 🍱 Piece/Cavity Descriptions
+## Piece/Cavity Descriptions
 
 ### List of Pieces
 
@@ -194,7 +194,7 @@ As a singleplayer game, players of blitz mode aim to remove every piece in the l
 
 ---
 
-## 🔌 Electrical Wiring Diagram
+## Electrical Wiring Diagram
 
 ![Electrical Wiring Diagram](docs/WIRING.png)
 
